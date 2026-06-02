@@ -1,0 +1,58 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+*.pyo
+
+# virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# never commit secrets
+.env
+*.env.local
+*.env.development
+*.env.production
+
+# backend generated data
+backend/uploads/
+backend/chroma_db/
+backend/logs/
+
+# node
+node_modules/
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+*.local
+
+# model cache
+~/.cache/whisper/
+~/.cache/torch/
+
+# editor
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# logs
+*.log
+logs/
+
+# test coverage
+.coverage
+htmlcov/
+.pytest_cache/
+
+# docker
+.dockerignore

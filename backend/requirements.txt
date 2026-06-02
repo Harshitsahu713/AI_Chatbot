@@ -1,0 +1,49 @@
+# ──────────────────────────────────────────────────────────────────────────────
+# AI Chatbot Backend - Python Dependencies
+# Install with: pip install -r requirements.txt
+# ──────────────────────────────────────────────────────────────────────────────
+
+# ─── Web Framework ────────────────────────────────────────────────────────────
+fastapi==0.111.0
+uvicorn[standard]==0.29.0        # ASGI server to run FastAPI
+python-multipart==0.0.9          # Required for file uploads
+
+# ─── Configuration ────────────────────────────────────────────────────────────
+pydantic-settings==2.2.1         # .env file loading with type safety
+
+# ─── MongoDB ──────────────────────────────────────────────────────────────────
+motor==3.4.0                     # Async MongoDB driver (built on PyMongo)
+pymongo==4.7.2                   # Sync MongoDB driver (dependency of motor)
+
+# ─── LangChain + Ollama ───────────────────────────────────────────────────────
+langchain>=0.2.0,<0.3.0          # Core LangChain framework
+langchain-community>=0.2.0,<0.3.0 # Community integrations
+langchain-ollama>=0.1.0,<0.2.0   # Official Ollama integration for LangChain
+langchain-core>=0.2.20,<0.3.0    # LangChain core abstractions (ollama needs >=0.2.20)
+
+# ─── Vector Database ──────────────────────────────────────────────────────────
+chromadb==0.5.0                  # Persistent vector database
+
+# ─── Embeddings ───────────────────────────────────────────────────────────────
+sentence-transformers==3.0.1     # Local embeddings (all-MiniLM-L6-v2) - FREE!
+
+# ─── PDF Processing ───────────────────────────────────────────────────────────
+pymupdf==1.24.3                  # Fast PDF text extraction (PyMuPDF / fitz)
+
+# ─── Voice: Speech-to-Text ────────────────────────────────────────────────────
+# openai-whisper requires ffmpeg on Windows. Install ffmpeg separately:
+#   winget install --id Gyan.FFmpeg  OR  choco install ffmpeg
+# Then uncomment the line below:
+# openai-whisper==20231117
+# Alternatively use faster-whisper (easier install, same accuracy):
+faster-whisper==1.0.3            # Drop-in Whisper replacement, no build tools needed
+
+# ─── Voice: Text-to-Speech ────────────────────────────────────────────────────
+gTTS==2.5.1                      # Google TTS (requires internet)
+
+# ─── HTTP Client ──────────────────────────────────────────────────────────────
+httpx==0.27.0                    # Async HTTP client (used for Ollama health check)
+
+# ─── Utilities ────────────────────────────────────────────────────────────────
+python-dotenv==1.0.1             # Load .env files
+aiofiles==23.2.1                 # Async file I/O
